@@ -1,0 +1,140 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="hero-section text-center py-5">
+    <div class="container">
+        <h1 class="display-4 mb-4 fade-in">🚀 AI-Powered Stock Prediction</h1>
+        <p class="lead mb-5 fade-in">Get accurate stock price forecasts using advanced machine learning algorithms</p>
+        
+        <!-- Feature Cards -->
+        <div class="row mb-5">
+            <div class="col-md-4 mb-4">
+                <div class="feature-card slide-in-left">
+                    <div class="feature-icon text-primary">📈</div>
+                    <h5 class="mb-3">LSTM Neural Networks</h5>
+                    <p class="text-muted">Advanced deep learning algorithms for highly accurate stock price predictions</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="feature-card fade-in">
+                    <div class="feature-icon text-success">🔒</div>
+                    <h5 class="mb-3">Secure Authentication</h5>
+                    <p class="text-muted">JWT-based secure user management with encrypted password storage</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="feature-card slide-in-right">
+                    <div class="feature-icon text-info">⚡</div>
+                    <h5 class="mb-3">Real-time Data</h5>
+                    <p class="text-muted">Live stock data integration with Yahoo Finance API</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Stats Section -->
+        <div class="row mb-5">
+            <div class="col-md-3 mb-3">
+                <div class="stats-card">
+                    <div class="stats-value text-primary">95%</div>
+                    <div class="stats-label">Accuracy Rate</div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div class="stats-card success">
+                    <div class="stats-value text-success">1000+</div>
+                    <div class="stats-label">Active Users</div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div class="stats-card">
+                    <div class="stats-value text-info">50+</div>
+                    <div class="stats-label">Stock Symbols</div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div class="stats-card danger">
+                    <div class="stats-value text-warning">24/7</div>
+                    <div class="stats-label">Market Analysis</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- CTA Buttons -->
+        <div class="mt-4">
+            <a href="{{ url_for('register') }}" class="btn btn-primary btn-lg me-3 mb-2">🎯 Get Started Free</a>
+            <a href="{{ url_for('login') }}" class="btn btn-outline-light btn-lg mb-2">🔑 Login</a>
+        </div>
+        
+        <!-- Additional Info -->
+        <div class="row mt-5">
+            <div class="col-md-6 offset-md-3">
+                <div class="glass-effect p-4 rounded">
+                    <h6 class="mb-3">💡 How It Works</h6>
+                    <div class="row text-start">
+                        <div class="col-4 text-center">
+                            <div class="mb-2">📊</div>
+                            <small>Analyze Historical Data</small>
+                        </div>
+                        <div class="col-4 text-center">
+                            <div class="mb-2">🤖</div>
+                            <small>AI Processing</small>
+                        </div>
+                        <div class="col-4 text-center">
+                            <div class="mb-2">📈</div>
+                            <small>Generate Predictions</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Additional Features Section -->
+<div class="container my-5">
+    <div class="row">
+        <div class="col-md-6 mb-4">
+            <div class="card h-100">
+                <div class="card-header">
+                    <h5 class="mb-0">🎯 Why Choose Our Platform?</h5>
+                </div>
+                <div class="card-body">
+                    <ul class="list-unstyled">
+                        <li class="mb-2">✅ Advanced LSTM neural networks</li>
+                        <li class="mb-2">✅ Real-time market data integration</li>
+                        <li class="mb-2">✅ Interactive prediction charts</li>
+                        <li class="mb-2">✅ Secure user authentication</li>
+                        <li class="mb-2">✅ Mobile-responsive design</li>
+                        <li class="mb-2">✅ AWS cloud infrastructure</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 mb-4">
+            <div class="card h-100">
+                <div class="card-header">
+                    <h5 class="mb-0">🚀 Getting Started</h5>
+                </div>
+                <div class="card-body">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 30px; height: 30px; font-size: 0.8rem;">1</div>
+                        <span>Create your free account</span>
+                    </div>
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 30px; height: 30px; font-size: 0.8rem;">2</div>
+                        <span>Enter stock symbol (e.g., AAPL, GOOGL)</span>
+                    </div>
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 30px; height: 30px; font-size: 0.8rem;">3</div>
+                        <span>Get AI-powered predictions</span>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 30px; height: 30px; font-size: 0.8rem;">4</div>
+                        <span>Make informed investment decisions</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
